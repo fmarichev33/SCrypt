@@ -1,0 +1,13 @@
+﻿build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.iobj
+*.ipdb
+*.bin
+*.tmp
+test_io_tmp.bin
+.cache/
